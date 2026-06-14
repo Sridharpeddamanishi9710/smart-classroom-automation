@@ -1,0 +1,3 @@
+ apiKey: "AIzaSyBRLDv5wDWZM9ol9BK33_66zxj8NZyA1CU"
+
+databaseURL: "https://smartclassroomiot-fbbe7-default-rtdb.firebaseio.com"

@@ -1,0 +1,23 @@
+{
+  "classroom": {
+    "zone1": {
+      "occupancy": "OFF",
+      "light": "OFF",
+      "distance": 0,
+      "mode": "AUTO"
+    },
+    "zone2": {
+      "occupancy": "OFF",
+      "light": "OFF",
+      "distance": 0,
+      "mode": "AUTO"
+    },
+    "zone3": {
+      "occupancy": "OFF",
+      "light": "OFF",
+      "distance": 0,
+      "mode": "AUTO"
+    },
+    "current": 0
+  }
+}
